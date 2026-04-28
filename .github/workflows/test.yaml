@@ -1,0 +1,9 @@
+name: GHA Practice Example
+
+on: 
+  push:
+  pull_request:
+  workflow_dispatch{}:
+
+jobs:
+  
